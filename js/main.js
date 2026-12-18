@@ -4,9 +4,9 @@
   including India's country code (91); do not add spaces or a plus sign.
 */
 window.STORE_CONFIG = window.STORE_CONFIG || {
-  whatsappNumber: "", // Example: "919876543210"
-  phone: "",          // Example: "+91 98765 43210"
-  email: "",          // Example: "hello@sscreative.in"
+  whatsappNumber: "918855983161",
+  phone: "+91 72493 43161",
+  email: "kishortiruke4196@gmail.com",
   upiId: ""            // Example: "sscreative@bank"
 };
 
