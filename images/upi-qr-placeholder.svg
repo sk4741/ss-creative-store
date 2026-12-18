@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-labelledby="title description">
+  <title id="title">Sample QR placeholder</title><desc id="description">Decorative sample code that is not scannable. Replace with your merchant UPI QR code.</desc>
+  <rect width="300" height="300" rx="22" fill="#fff8f3"/><rect x="21" y="21" width="258" height="258" rx="12" fill="#fff" stroke="#e9dce3" stroke-width="3"/>
+  <g fill="#604c5e"><path d="M42 42h66v66H42zm14 14v38h38V56zM192 42h66v66h-66zm14 14v38h38V56zM42 192h66v66H42zm14 14v38h38v-38z"/><path d="M128 42h14v14h-14zm28 0h14v28h-14zm-28 28h28v14h-28zm-14 28h28v14h-28zm28 14h14v28h-14zm28 0h14v14h-14zm28 0h14v28h-14zm42 0h14v14h-14zm-84 28h14v14h-14zm28 0h28v14h-28zm42 0h14v28h-14zm28 0h14v14h-14zm-126 14h28v14h-28zm42 14h14v14h-14zm28 0h14v28h-14zm28 14h28v14h-28zm-70 14h14v28h-14zm28 14h14v14h-14zm42 14h14v14h-14zm28 0h14v28h-14zm-112 14h14v14h-14zm28 14h28v14h-28zm56 0h14v14h-14z"/></g>
+  <rect x="74" y="128" width="152" height="44" rx="8" fill="#bf4775"/><text x="150" y="156" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1">SAMPLE ONLY</text>
+</svg>
